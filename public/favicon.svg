@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <rect width="512" height="512" fill="#0a0a0a"/>
+  <rect x="16" y="16" width="480" height="480" fill="none" stroke="#00ff9c" stroke-width="6"/>
+  <text x="256" y="232" text-anchor="middle" fill="#00ff9c" font-family="'JetBrains Mono', monospace" font-size="120" font-weight="700" letter-spacing="6">HRK</text>
+  <text x="256" y="340" text-anchor="middle" fill="#00ff9c" font-family="'JetBrains Mono', monospace" font-size="72" font-weight="700">//</text>
+  <circle cx="256" cy="420" r="10" fill="#00ff9c"/>
+</svg>
